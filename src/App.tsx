@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from "react";
 import {
   activities,
+  assetPath,
   education,
   interests,
   projects,
@@ -182,7 +183,7 @@ function App() {
           <div className="hero-visual">
             <div className="hero-photo-frame">
               <img
-                src="/images/profile/home-01.png"
+                src={assetPath("images/profile/home-01.png")}
                 alt="Napat Boonsej in his Thammasat University graduation gown"
                 fetchPriority="high"
               />
@@ -295,7 +296,7 @@ function App() {
               <div className="experience-image-gallery">
                 <figure>
                   <img
-                    src="/images/experience/work-experience-01.jpg"
+                    src={assetPath("images/experience/work-experience-01.jpg")}
                     alt="Protoss Technology logo from the original portfolio"
                     loading="lazy"
                     decoding="async"
@@ -304,7 +305,7 @@ function App() {
                 </figure>
                 <figure>
                   <img
-                    src="/images/experience/work-experience-02.png"
+                    src={assetPath("images/experience/work-experience-02.png")}
                     alt="Business workflow diagram from the original portfolio"
                     loading="lazy"
                     decoding="async"
