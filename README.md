@@ -1,33 +1,32 @@
 # Napat Boonsej — Portfolio
 
-A responsive React and TypeScript portfolio built from the publicly accessible [Google Sites portfolio](https://sites.google.com/view/napat-boonsej-port-folio/home).
+A minimalist, responsive portfolio for Napat Boonsej (Kimmon), built with React, TypeScript, and Vite.
+
+**Status:** Complete and published on GitHub Pages
+
+**Live site:** [kimmon1910.github.io/My_profile](https://kimmon1910.github.io/My_profile/)
+
+The portfolio features selected UX/UI, data, and testing projects, professional experience, education, skills, activities, and contact information. Project images are stored locally in `public/images/`.
 
 ## Run locally
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-Run `npm run build` to create the production bundle in `dist/`.
+Create a production build with:
 
-## Publish on GitHub Pages
+```bash
+npm run build
+```
 
-The GitHub Actions workflow in `.github/workflows/deploy.yml` deploys the site
-when changes are pushed to `main`. In the repository's **Settings → Pages**,
-set the build and deployment source to **GitHub Actions**. The expected public
-URL is <https://kimmon1910.github.io/My_profile/>.
+## Deployment
 
-## Source inventory
-
-The site source includes About, Activities, Experience, Work Experience, five UX/UI project pages, and four data/testing project pages. Text and project details are transcribed from those pages; the profile lists a Computer Science degree from Thammasat University, a Business Analyst internship at Protoss Technology, and the skills shown in the About page. Only the public email address is used for contact.
-
-Following the owner's clarification, the course project is presented under the name **Web TU RAWC**, using the description and image from its linked detail page. No certificate document was present in the accessible pages. Workshop and activity entries are included where described by the source.
-
-Original content images retrieved from Google Sites are stored under `public/images/`. `public/images/source-manifest.json` maps source pages to their local image files. No images failed retrieval. The portfolio uses original images rather than substitute stock imagery.
+GitHub Actions automatically builds and deploys the site to GitHub Pages when changes are pushed to `main`. The workflow is defined in `.github/workflows/deploy.yml`.
 
 ## Project structure
 
-- `src/data/portfolio.ts` — verified portfolio content and source-page links
-- `src/App.tsx` and `src/styles.css` — accessible single-page interface and responsive design
-- `public/images/` — locally stored source images
+- `src/data/portfolio.ts` — portfolio content
+- `src/App.tsx` and `src/styles.css` — application and responsive design
+- `public/images/` — portfolio images
