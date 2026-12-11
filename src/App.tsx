@@ -292,6 +292,14 @@ function App() {
                   <li>Analyzed workflow pain points and proposed software extensions and feature improvements.</li>
                   <li>Mapped user journeys and wireframes in Figma; gained foundational experience with database structures for CRM integration.</li>
                 </ul>
+                <a
+                  className="text-link"
+                  href="https://sites.google.com/view/napat-boonsej-port-folio/work-experience"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  View full work experience <ArrowIcon diagonal />
+                </a>
               </div>
               <div className="experience-image-gallery">
                 <figure>
